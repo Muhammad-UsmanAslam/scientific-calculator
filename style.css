@@ -1,0 +1,129 @@
+/* ===== RESET & BASE ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #1a1a2e;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ===== CALCULATOR CONTAINER ===== */
+.calculator {
+  background-color: #16213e;
+  border-radius: 16px;
+  padding: 24px;
+  width: 380px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+
+/* ===== HEADER ===== */
+header h1 {
+  text-align: center;
+  color: #a8b2d1;
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+/* ===== DISPLAY ===== */
+.display {
+  background-color: #0f3460;
+  color: #e2e8f0;
+  font-size: 32px;
+  text-align: right;
+  padding: 20px 16px;
+  border-radius: 10px;
+  min-height: 72px;
+  word-break: break-all;
+  overflow: hidden;
+  margin-bottom: 16px;
+  font-family: 'Courier New', monospace;
+  border: 1px solid #1a4a7a;
+}
+
+/* ===== BUTTON GRID ===== */
+.buttons-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+}
+
+/* ===== COMMON BUTTON STYLES ===== */
+.btn {
+  padding: 16px 8px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.1s ease, background-color 0.2s ease;
+  font-weight: 600;
+}
+
+.btn:hover {
+  transform: scale(1.08);
+}
+
+.btn:active {
+  transform: scale(0.95);
+}
+
+/* ===== SCIENTIFIC BUTTONS (blue-teal) ===== */
+.btn.sci {
+  background-color: #1b4965;
+  color: #5fb8d9;
+}
+
+.btn.sci:hover {
+  background-color: #236b8e;
+}
+
+/* ===== NUMBER BUTTONS (dark gray) ===== */
+.btn.number {
+  background-color: #2a2d3e;
+  color: #e2e8f0;
+}
+
+.btn.number:hover {
+  background-color: #3a3d4e;
+}
+
+/* ===== OPERATOR BUTTONS (orange) ===== */
+.btn.operator {
+  background-color: #e94560;
+  color: #ffffff;
+}
+
+.btn.operator:hover {
+  background-color: #ff6b81;
+}
+
+/* ===== CONTROL BUTTONS (muted) ===== */
+.btn.control {
+  background-color: #533483;
+  color: #d4bfff;
+}
+
+.btn.control:hover {
+  background-color: #6b44a8;
+}
+
+/* ===== EQUALS BUTTON (green, spans 2 rows) ===== */
+.btn.equals {
+  background-color: #00b894;
+  color: #ffffff;
+  font-size: 22px;
+  grid-row: span 2;
+}
+
+.btn.equals:hover {
+  background-color: #00d9a7;
+}
